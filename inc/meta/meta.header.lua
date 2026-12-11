@@ -3,6 +3,7 @@
 -- author:  Zsolt Tasnadi
 -- desc:    Life of a programmer in the Vector
 -- site:    https://games.teletype.hu
+-- repo:    https://git.teletypegames.org/games/mranderson
 -- license: MIT
 -- version: 0.1
 -- script:  lua
