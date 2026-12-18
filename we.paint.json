@@ -2,5 +2,9 @@
   "colors": {
     "c64": {}
   },
-  "exports": {}
+  "exports": {
+    "assets_src/tiles.aseprite": {
+      "path": "inc/meta/meta.assets.lua"
+    }
+  }
 }
